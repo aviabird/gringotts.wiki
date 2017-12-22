@@ -2,6 +2,10 @@
 As of now we will be having **ResponseHandler per Gateway**.
 Need to discuss if response handling per can be made Generic.
 
+This module will have single public method which will parse the method:
+
+ResponseHandler.parse(term)
+
 ## Response Return
 Response module should return tuple with 2 elements.
 
