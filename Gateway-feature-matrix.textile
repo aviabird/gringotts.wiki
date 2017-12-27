@@ -1,9 +1,9 @@
 h1. Features by Gateway
 
 | *Name* | *PCI required* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* | *Card Store* |
-| "Authorize.net":http://www.authorize.net/ | &#10004; | X | X | X | X | X | X | - |
-| "CAMS":https://www.centralams.com/ | X | X | X | X | X | X | X | - |
-| "wirecard":http://www.wirecard.com/ | X | X | X | X | X | X | X | - |
-| "Monei":http://www.monei.net/ | X | X | X | X | X | X | X | - |
-| "Stripe":https://stripe.com/ | X | X | X | X | X | X | X | - |
-| "Paymill":https://paymill.com/ | X | X | X | X | X | X | X | - |
+| "Authorize.net":http://www.authorize.net/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; |
+| "CAMS":https://www.centralams.com/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; | &#10060; |
+| "wirecard":http://www.wirecard.com/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; | &#9989; |
+| "Monei":http://www.monei.net/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; | &#9989; |
+| "Stripe":https://stripe.com/ | &#10060; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; |
+| "Paymill":https://paymill.com/ | &#9989; | X | X | X | X | X | X | - |
