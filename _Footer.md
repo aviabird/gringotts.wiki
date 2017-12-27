@@ -1,1 +1,1 @@
-**For detailed docs please visit [hex.pm](https://hexdocs.pm/gringotts/Gringotts.html)**
+### **For detailed docs please visit [hex.pm](https://hexdocs.pm/gringotts/Gringotts.html)**
