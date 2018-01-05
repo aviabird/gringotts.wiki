@@ -10,6 +10,12 @@ It should be out goto approach. If that is not possible or difficult to implemen
 
 [This video][pic_bypass] explains very easily how to bypass the need for PCI compliance by not storing or passing card data to application server rather passing it to gateway(securion in this case) servers and getting a **token** in return and using it to make any further requests. This way you avoid any risk of credit card info theft in case of a breach on your servers.
 
+Keep in mind while developing for this process you'll have to use some sort of method to get a token from the gateway server.
+
+Some ways in which gateways give you tokens:-
+* Opening a pop-up just like stripe does to authenticate your card info.
+* Adding custom form as explained in this [video][pic_bypass]
+
 ## Project setup
 
 ### Library
