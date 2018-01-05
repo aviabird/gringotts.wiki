@@ -1,4 +1,10 @@
-This purpose of this document is to help developers get started with adding new gateways to [Gringotts][gringotts].
+Document is to help developers get started with adding new gateways to [Gringotts][gringotts].
+
+Before you even get started with the implementation of your gateway, its highly recommended that you get yourself acquainted with [PCI compliance][pci].
+
+Now the question you need to ask yourself is **can you implement this gateway such that the developer who wants to use this library does not have to take PIC compliance.**
+
+It should be out goto approach. If that is not possible or difficult to implement then you can implement where lib user has to take PCI compliance.
 
 ## Project setup
 
@@ -24,7 +30,7 @@ Make this change to use your local setup to refer to you local copy of lib, this
   end
 ```
 
-## Process 
+## Library structure 
 
 * Public api is present in [gringotts.ex][gringotts.ex] file.
 * This public api needs to be called from the application which uses this lib and this doesn't change at least not by you in most cases.
@@ -61,7 +67,7 @@ While we write detailed guidelines take a look at [monei implementation][monie].
 Also, make sure you edit the [gateway feature matrix][gfmatrix]
 
 
-
+[pci]: https://www.pcicomplianceguide.org/faq/
 [gringotts]: https://github.com/aviabird/gringotts
 [gringotts.ex]: https://github.com/aviabird/gringotts/blob/master/lib/gringotts.ex
 [gringotts_example]: https://github.com/aviabird/gringotts_payment
