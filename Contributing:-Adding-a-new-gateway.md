@@ -1,10 +1,14 @@
 Document is to help developers get started with adding new gateways to [Gringotts][gringotts].
 
-Before you even get started with the implementation of your gateway, its highly recommended that you get yourself acquainted with [PCI compliance][pci].
+Before you even get started with the implementation of your gateway, its highly recommended that you get yourself acquainted with PCI compliance resources [text][pci], [video][pic_vid].
 
 Now the question you need to ask yourself is **can you implement this gateway such that the developer who wants to use this library does not have to take PIC compliance.**
 
 It should be out goto approach. If that is not possible or difficult to implement then you can implement where lib user has to take PCI compliance.
+
+### How to bypass PCI compliance
+
+[This video][pic_bypass] explains very easily how to bypass the need for PCI compliance by not storing or passing card data to application server rather passing it to gateway(securion in this case) servers and getting a **token** in return and using it to make any further requests. This way you avoid any risk of credit card info theft in case of a breach on your servers.
 
 ## Project setup
 
@@ -68,6 +72,8 @@ Also, make sure you edit the [gateway feature matrix][gfmatrix]
 
 
 [pci]: https://www.pcicomplianceguide.org/faq/
+[pic_vid]: https://www.youtube.com/watch?v=jcJpVEv16pk
+[pic_bypass]: https://youtu.be/vGKMcGE3oxk?t=2m10s
 [gringotts]: https://github.com/aviabird/gringotts
 [gringotts.ex]: https://github.com/aviabird/gringotts/blob/master/lib/gringotts.ex
 [gringotts_example]: https://github.com/aviabird/gringotts_payment
