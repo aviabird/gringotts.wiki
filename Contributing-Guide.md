@@ -7,10 +7,9 @@ There are many ways to contribute to `gringotts`,
 3. Moving forward on the [roadmap][roadmap] or on tasks being tracked in the
    [`next-release` project][project-nx-rel].
 
-We manage our [projects][projects] closely so if you're a first time
+We manage our development using [milestones][milestones] and issues so if you're a first time
 contributor, look out for the [`good first issue`][first-issues] and the
-[`hotlist: community-help`][ch-issues] labels on the [issues][issues] page.\
-Also keep an eye on our "To Do" column in the [projects][projects].
+[`hotlist: community-help`][ch-issues] labels on the [issues][issues] page.
 
 The docs are hosted on [hexdocs.pm][hexdocs] and are updated for each
 release. **You must build the docs locally using `mix docs` to get the bleeding
@@ -34,7 +33,7 @@ unrelated modules.
       `[<gateway-name>] <title>`
 
 [gringotts]: https://github.com/aviabird/gringotts
-[projects]: https://github.com/aviabird/gringotts/projects
+[milestones]: https://github.com/aviabird/gringotts/milestone
 [project-nx-rel]: https://github.com/aviabird/gringotts/projects/2
 [issues]: https://github.com/aviabird/gringotts/issues
 [first-issues]: https://github.com/aviabird/gringotts/issues?q=is%3Aissue+is%3Aopen+label%3A"good+first+issue"
@@ -101,9 +100,9 @@ inspiration.
 ## Writing test cases
 
 `gringotts` has mock and integration tests. We have currently used
-[`bypass`][bypass] and [`mock`][mock] for mock tests, but we recommed using
-[`mox`][mox] as it allows running tests asynchronously. Take a look at [MONEI's
-mock tests][src-monei-tests] for inspiration.
+[`bypass`][bypass] and [`mock`][mock] for mock tests, but we don't recommed
+using `mock` as it constrains tests to run serially. Use [`mox`][mox] instead.\
+Take a look at [MONEI's mock tests][src-monei-tests] for inspiration.
 
 --------------------------------------------------------------------------------
 
