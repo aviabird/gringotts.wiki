@@ -1,1 +1,1 @@
-### **For detailed docs please visit [hex.pm](https://hexdocs.pm/gringotts/Gringotts.html)**
+**Chat/Discuss** with the core team on [gitter](https://gitter.im/aviabird/gringotts) directly
