@@ -1,1 +1,2 @@
-**Chat/Discuss** with the core team on [gitter](https://gitter.im/aviabird/gringotts) directly
+**Chat/Discuss** with the core team directly on [gitter][gitter]!
+[gitter]: https://gitter.im/aviabird/gringotts

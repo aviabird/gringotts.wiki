@@ -28,6 +28,38 @@ Make sure you base your work off the `dev` branch.
 which will generate a barebones gateway implementation and an empty
 test-suite.
 
+Let's say you wish to implement a module for the `DiagonAlley` gateway, this is
+how you might use it,
+
+```
+$ mix gringotts.new "Diagon Alley"
+Generating barebones implementation for Diagon Alley.
+Hit enter to select the suggestion.
+
+Module name [DiagonAlley] 
+
+Homepage URL [https://www.diagonalley.com] 
+
+Filename [diagon_alley.ex] 
+
+Comma separated list of required configuration keys:
+(This can be skipped by hitting `Enter`)
+>  foo, bar
+
+Does this look good?
+[gateway: "Diagon Alley",
+ gateway_module: "DiagonAlley",
+ gateway_underscore: "diagon_alley.ex",
+ gateway_filename: "diagon_alley.ex",
+ required_config_keys: [:foo, :bar],
+ gateway_url: "https://www.diagonalley.com",
+ mock_test_filename: "diagon_alley_test.exs",
+ mock_response_filename: "diagon_alley_mock.exs"]
+> [Yn] y
+* creating lib/gringotts/gateways/diagon_alley.ex
+* creating test/integration/gateways/diagon_alley_test.exs
+```
+
 We highly recommend starting off from this stock implementation to stay
 consistent with other ones. Moreover the docs contain instructions which will
 guide you in not only implementing the methods, but also writing clear, complete
@@ -56,7 +88,7 @@ Gateway's servers.
 On the other hand, compliant merchants can use `gringotts` on
 their server and make requests to the Gateway using `gringotts`.
 
-[roadmap]: https://github.com/aviabird/gringotts/wiki/Changelog#roadmap
+[roadmap]: https://github.com/aviabird/gringotts/wiki/Roadmap
 [non-pci-issue]: https://github.com/aviabird/gringotts/issues/83
 [pci-faq]: https://www.pcicomplianceguide.org/faq/
 [pci-vid]: https://www.youtube.com/watch?v=jcJpVEv16pk
