@@ -1,4 +1,4 @@
-h1. Features by Gateway
+h1. Features by Gateway that have been implemented
 
 | *Name* | *PCI mandatory* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* | *Card Store* | *Card unstore* |
 | "Authorize.net":http://www.authorize.net/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; |
@@ -8,3 +8,4 @@ h1. Features by Gateway
 | "Stripe":https://stripe.com/ | &#10060; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; |
 | "Paymill":https://paymill.com/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; |
 | "Trexle":https://trexle.com/ | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; | &#10060; | &#9989;  | &#10060; |
+| "GlobalCollect":http://www.authorize.net/ | &#9989; | &#9989; | &#9989; | &#9989; | &#9989; | &#10060; | &#10060; | &#10060; | &#10060; |
